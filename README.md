@@ -47,7 +47,7 @@
 <p align="center">
   <img src="./assets/card-proj-tift.svg" alt="TIFT Study Corner" width="48.5%" />
   &nbsp;
-  <a href="discord.gg/rival-roblox">
+  <a href="https://www.discord.gg/rival-roblox">
     <img src="./assets/card-proj-rng.svg" alt="RNG Rednecks Gaming" width="48.5%" />
   </a>
 </p>
