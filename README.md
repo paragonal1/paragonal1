@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/dragon-banner.png" alt="Paragonal Banner" width="100%" />
+  <img src="./assets/winter-banner.png" alt="Paragonal Blue Hour Winter Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2600&pause=1100&color=E50914&center=true&vCenter=true&width=520&lines=UI+Designer;Node.js+%26+TypeScript+Developer;Discord+Bot+Developer;" alt="Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2600&pause=1100&color=60A5FA&center=true&vCenter=true&width=520&lines=UI+Designer;Node.js+%26+TypeScript+Developer;Discord+Bot+Developer;Frontend+Dev+%40+RNG" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="Winter Frost Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="Winter Frost Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="Winter Frost Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -47,13 +47,13 @@
 <p align="center">
   <img src="./assets/card-proj-tift.svg" alt="TIFT Study Corner" width="48.5%" />
   &nbsp;
-  <a href="https://www.discord.gg/rival-roblox">
+  <a href="https://discord.gg/rednecks">
     <img src="./assets/card-proj-rng.svg" alt="RNG Rednecks Gaming" width="48.5%" />
   </a>
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="Winter Frost Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -61,11 +61,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=paragonal1&background=0A0103&border=8B0000&stroke=450006&ring=D90429&fire=FF2400&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E50914&sideLabels=EAE4E4&dates=A39A9A&border_radius=10" alt="Paragonal Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=paragonal1&background=04102B&border=3B82F6&stroke=1E3A8A&ring=60A5FA&fire=93C5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=60A5FA&sideLabels=DBEAFE&dates=93C5FD&border_radius=10" alt="Paragonal Streak Stats" />
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="Winter Frost Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -75,5 +75,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-footer.svg" alt="Footer" width="100%" />
+  <img src="./assets/winter-footer.svg" alt="Winter Blue Hour Footer" width="100%" />
 </p>

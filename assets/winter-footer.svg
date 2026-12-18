@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" fill="none">
+  <defs>
+    <linearGradient id="winterFooterBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030D24" />
+      <stop offset="30%" stop-color="#1E3A8A" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="70%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#030D24" />
+    </linearGradient>
+    <linearGradient id="winterFooterWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06163B" />
+      <stop offset="50%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#06163B" />
+    </linearGradient>
+  </defs>
+
+  <path d="M0 52 Q 225 18 450 48 T 900 42 L 900 110 L 0 110 Z" fill="url(#winterFooterBg)" opacity="0.62">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite"
+      values="M0 52 Q 225 18 450 48 T 900 42 L 900 110 L 0 110 Z; M0 38 Q 225 70 450 36 T 900 54 L 900 110 L 0 110 Z; M0 52 Q 225 18 450 48 T 900 42 L 900 110 L 0 110 Z" />
+  </path>
+
+  <path d="M0 68 Q 225 38 450 64 T 900 58 L 900 110 L 0 110 Z" fill="url(#winterFooterWave)" opacity="0.88">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 68 Q 225 38 450 64 T 900 58 L 900 110 L 0 110 Z; M0 58 Q 225 82 450 52 T 900 72 L 900 110 L 0 110 Z; M0 68 Q 225 38 450 64 T 900 58 L 900 110 L 0 110 Z" />
+  </path>
+
+  <circle cx="160" cy="40" r="2.2" fill="#E0F2FE" opacity="0.8">
+    <animate attributeName="cy" values="20;58;20" dur="4.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.95;0" dur="4.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="450" cy="32" r="2.6" fill="#FFFFFF" opacity="0.85">
+    <animate attributeName="cy" values="16;54;16" dur="3.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0" dur="3.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="740" cy="42" r="2.2" fill="#BAE6FD" opacity="0.8">
+    <animate attributeName="cy" values="22;60;22" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.95;0" dur="5s" repeatCount="indefinite" />
+  </circle>
+</svg>

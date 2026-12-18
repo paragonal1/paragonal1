@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="900" height="36" fill="none">
+  <defs>
+    <linearGradient id="frostLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030D24" stop-opacity="0" />
+      <stop offset="22%" stop-color="#2563EB" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="1" />
+      <stop offset="78%" stop-color="#2563EB" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#030D24" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="iceCrest" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="20" y="17" width="860" height="2" rx="1" fill="url(#frostLine)" />
+  <rect x="180" y="13" width="210" height="1" rx="0.5" fill="#1D4ED8" opacity="0.5" />
+  <rect x="510" y="13" width="210" height="1" rx="0.5" fill="#1D4ED8" opacity="0.5" />
+  <rect x="180" y="22" width="210" height="1" rx="0.5" fill="#1D4ED8" opacity="0.5" />
+  <rect x="510" y="22" width="210" height="1" rx="0.5" fill="#1D4ED8" opacity="0.5" />
+
+  <path d="M450 5 L458 18 L450 31 L442 18 Z" fill="url(#iceCrest)" />
+  <path d="M437 18 L423 11 L430 18 L423 25 Z" fill="#60A5FA" />
+  <path d="M463 18 L477 11 L470 18 L477 25 Z" fill="#60A5FA" />
+  <circle cx="450" cy="18" r="2.2" fill="#FFFFFF" opacity="0.95">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+</svg>

@@ -1,53 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 138" width="900" height="138" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="900" height="148" fill="none">
   <defs>
-    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#110204" />
-      <stop offset="55%" stop-color="#080102" />
-      <stop offset="100%" stop-color="#140205" />
+    <linearGradient id="bgWinterCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05163B" />
+      <stop offset="55%" stop-color="#030D24" />
+      <stop offset="100%" stop-color="#081F4E" />
     </linearGradient>
-    <radialGradient id="topGlow" cx="50%" cy="0%" r="65%">
-      <stop offset="0%" stop-color="#D90429" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#080102" stop-opacity="0" />
+    <radialGradient id="frostGlow" cx="50%" cy="0%" r="68%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#030D24" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#D90429" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#7A000A" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#D90429" stop-opacity="0.85" />
-    </linearGradient>
-    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D90429" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FF2400" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#D90429" stop-opacity="0" />
+    <linearGradient id="frostBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.88" />
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.88" />
     </linearGradient>
   </defs>
 
-  <rect x="1.5" y="1.5" width="897" height="135" rx="12" fill="url(#bgCard)" />
-  <rect x="1.5" y="1.5" width="897" height="135" rx="12" fill="url(#topGlow)" />
-  <rect x="1.5" y="1.5" width="897" height="135" rx="12" stroke="url(#borderRim)" stroke-width="1.5" />
-  <rect x="90" y="1.5" width="720" height="1.5" fill="url(#topHighlight)" />
-
-  <!-- Subtle corner brackets -->
-  <path d="M12 22V12H22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
-  <path d="M878 12H888V22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
-  <path d="M12 116V126H22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
-  <path d="M878 126H888V116" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+  <!-- Main Card Surface slightly recessed from top to make room for snowy cap -->
+  <rect x="2" y="10" width="896" height="136" rx="12" fill="url(#bgWinterCard)" />
+  <rect x="2" y="10" width="896" height="136" rx="12" fill="url(#frostGlow)" />
+  <rect x="2" y="10" width="896" height="136" rx="12" stroke="url(#frostBorder)" stroke-width="1.4" />
 
   
-  <rect x="30" y="24" width="4" height="20" rx="2" fill="#E50914" />
-  <text x="44" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3EEE8" letter-spacing="1.8">CONNECT</text>
-  <line x1="30" y1="54" x2="870" y2="54" stroke="#590008" stroke-width="1" opacity="0.85" />
+  <rect x="30" y="34" width="4" height="20" rx="2" fill="#60A5FA" />
+  <text x="44" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#EFF6FF" letter-spacing="1.8">CONNECT</text>
+  <line x1="30" y1="64" x2="870" y2="64" stroke="#1E3A8A" stroke-width="1" opacity="0.85" />
+  
+  <!-- Frosted winter fern & ice berries accent -->
+  <g transform="translate(872, 26) scale(-1, 1)" opacity="0.92">
+    <path d="M2 2 Q 16 8, 28 20" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" fill="none" />
+    <path d="M8 5 L 15 2 M13 8 L 21 6 M18 12 L 26 11 M10 7 L 7 15 M16 11 L 13 20 M21 15 L 19 24" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="14" cy="14" r="2.3" fill="#E0F2FE" />
+    <circle cx="20" cy="10" r="1.9" fill="#93C5FD" />
+    <circle cx="9" cy="10" r="1.7" fill="#BAE6FD" />
+  </g>
 
-  <!-- Centered Discord CTA pill inside card -->
-  <g transform="translate(340, 72)">
-    <rect x="0" y="0" width="220" height="42" rx="9" fill="#130204" stroke="#D90429" stroke-width="1.3" />
-    <rect x="104" y="0" width="116" height="42" rx="9" fill="#9E0012" />
-    <rect x="104" y="0" width="14" height="42" fill="#9E0012" />
-    <line x1="104" y1="0" x2="104" y2="42" stroke="#FF2E3B" stroke-width="1" opacity="0.55" />
-    <rect x="0" y="0" width="220" height="42" rx="9" stroke="#D90429" stroke-width="1.3" />
+
+  <g transform="translate(340, 80)">
+    <rect x="0" y="0" width="220" height="42" rx="9" fill="#04102B" stroke="#60A5FA" stroke-width="1.3" />
+    <rect x="104" y="0" width="116" height="42" rx="9" fill="#1D4ED8" />
+    <rect x="104" y="0" width="14" height="42" fill="#1D4ED8" />
+    <line x1="104" y1="0" x2="104" y2="42" stroke="#93C5FD" stroke-width="1" opacity="0.55" />
+    <rect x="0" y="0" width="220" height="42" rx="9" stroke="#60A5FA" stroke-width="1.3" />
     <g transform="translate(13, 12) scale(0.75)"><path d="M19.3 5.3C17.9 4.6 16.4 4.2 14.8 3.9L14.3 5C12.8 4.8 11.2 4.8 9.7 5L9.2 3.9C7.6 4.2 6.1 4.6 4.7 5.3C2 9.4 1.2 13.4 1.6 17.3C3.4 18.7 5.2 19.5 7 20L8 18.4C7.2 18.1 6.5 17.7 5.8 17.2L6.3 16.8C9.9 18.5 14.1 18.5 17.7 16.8L18.2 17.2C17.5 17.7 16.8 18.1 16 18.4L17 20C18.8 19.5 20.6 18.7 22.4 17.3C22.8 12.8 21.6 8.8 19.3 5.3ZM8.9 14.9C7.8 14.9 6.9 13.9 6.9 12.7C6.9 11.5 7.8 10.5 8.9 10.5C10 10.5 10.9 11.5 10.9 12.7C10.9 13.9 10 14.9 8.9 14.9ZM15.1 14.9C14 14.9 13.1 13.9 13.1 12.7C13.1 11.5 14 10.5 15.1 10.5C16.2 10.5 17.1 11.5 17.1 12.7C17.1 13.9 16.2 14.9 15.1 14.9Z" fill="#FFFFFF"/></g>
-    <text x="37" y="25.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#EAE4E4" letter-spacing="0.8">DISCORD</text>
+    <text x="37" y="25.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#DBEAFE" letter-spacing="0.8">DISCORD</text>
     <text x="116" y="25.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">paragonal1</text>
     <path d="M198 25L205 18M200 18H205V23" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
   </g>
+
+  
+  <!-- Thick fluffy snow cap cleanly draped across the entire top card lip -->
+  <path d="M4 15 C 14 4, 102 3, 126 9 C 162 14, 266 2, 306 7 C 350 13, 460 2, 504 8 C 548 14, 662 2, 702 7 C 736 12, 810 4, 896 15 C 898 19, 886 21, 828 18 C 804 21, 730 16, 702 19 C 666 21, 540 15, 504 19 C 466 21, 344 15, 306 19 C 270 21, 156 16, 126 19 C 100 22, 12 22, 4 15 Z" fill="#93C5FD" opacity="0.88" />
+  <path d="M6 14 C 16 4, 104 3, 126 9 C 162 14, 266 2, 306 7 C 350 13, 460 2, 504 8 C 548 14, 662 2, 702 7 C 736 12, 812 4, 894 14 C 892 17, 882 18, 828 16 C 804 18, 730 14, 702 16 C 666 18, 540 13, 504 16 C 466 18, 344 13, 306 16 C 270 18, 156 14, 126 16 C 102 18, 12 18, 6 14 Z" fill="#F8FBFF" />
+  <!-- Hanging icicles -->
+  <path d="M189 17 Q 192.5 30, 196 17 Z" fill="#E0F2FE" />
+  <path d="M200 17 Q 202.5 25, 205 17 Z" fill="#BAE6FD" />
+  <path d="M648 17 Q 651.5 29, 655 17 Z" fill="#E0F2FE" />
 
 </svg>
